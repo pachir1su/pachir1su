@@ -67,31 +67,50 @@
     }
   ],
   "current": {
-    "observed_at": "2026-08-19T04:49:29+09:00",
+    "observed_at": "2026-12-29T03:57:33+09:00",
     "profile_card": {
-      "rank": "A",
-      "percentile": 18.258614,
+      "rank": "A+",
+      "percentile": 8.702877,
       "stats": {
-        "stars": 44,
-        "commits": 2180,
-        "pull_requests": 507,
-        "issues": 466,
-        "reviews": 340,
-        "followers": 86
+        "stars": 82,
+        "commits": 10381,
+        "pull_requests": 1925,
+        "issues": 803,
+        "reviews": 901,
+        "followers": 179
       }
     },
     "github_readme_stats": {
       "rank": "A",
-      "percentile": 18.660253,
+      "percentile": 13.06718,
       "stats": {
-        "stars": 44,
-        "commits": 2180,
-        "pull_requests": 507,
-        "issues": 466,
-        "reviews": 340,
-        "followers": 86
+        "stars": 82,
+        "commits": 10381,
+        "pull_requests": 1925,
+        "issues": 803,
+        "reviews": 901,
+        "followers": 179
       }
     }
   },
-  "rank_changes": []
+  "rank_changes": [
+    {
+      "source": "profile_card",
+      "direction": "promotion",
+      "from": "A",
+      "to": "A+",
+      "detected_at": "2026-12-29T03:57:33+09:00",
+      "previous_recorded_at": "2026-08-19T04:49:29+09:00",
+      "previous_percentile": 18.258614,
+      "current_percentile": 8.702877,
+      "stats": {
+        "stars": 82,
+        "commits": 10381,
+        "pull_requests": 1925,
+        "issues": 803,
+        "reviews": 901,
+        "followers": 179
+      }
+    }
+  ]
 }
